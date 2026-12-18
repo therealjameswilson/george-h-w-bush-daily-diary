@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>George H. W. Bush Daily Diary | Presidential Records</title>
+<meta name="description" content="Browse President George H. W. Bush’s daily schedules, telephone calls, meetings and travel. Copy FRUS source notes and download individual dates from the George H. W. Bush Presidential Library.">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css">
+
+<script defer src="records.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar"><a class="brand" href="./index.html"><img src="mark.svg" alt="">Presidential Records</a>
+<nav><a href="#about" class="about" aria-label="About the collection"><span data-icon="info"></span>About<span class="wide"> the collection</span></a>
+<a href="#download" class="btn" id="download" aria-label="Download project"><span data-icon="download"></span><span>Download<span class="wide"> project</span></span></a></nav></div></header>
+<div id="browse">
+<section class="hero"><div class="wrap">
+<div class="over">1989 <i></i> 1993</div>
+<h1>George H. W. Bush<br>Daily Diary</h1>
+<div class="facts"><span><b data-icon="book"></b>1,462 dates</span><span><b data-icon="folder"></b>2,936 dated PDFs</span><span><b data-icon="archive"></b>31 related files</span></div>
+</div></section>
+<main class="wrap listing" id="entries">
+<div class="tools">
+<h2>Daily files</h2>
+<div class="fields">
+<label class="search"><b data-icon="search"></b><input type="search" id="query" aria-label="Search all dates, names or keywords" placeholder="Search dates, names, or keywords"></label>
+<label class="select"><b data-icon="calendar"></b><select id="year" aria-label="Year"><option value="">All years</option></select><b data-icon="down"></b></label>
+<label class="select"><select id="month" aria-label="Month"><option value="">All months</option></select><b data-icon="down"></b></label>
+</div></div>
+<div class="kinds" aria-label="Document type" role="group"><button data-kind="" aria-pressed="true">All files</button><button data-kind="Diary" aria-pressed="false">Diary</button><button data-kind="Backup" aria-pressed="false">Backup</button></div>
+<div class="summary"><span id="status" role="status"></span><div class="flags"><label><input type="checkbox" id="scans"> Search scans only</label><label><input type="checkbox" id="gaps"> Show empty folders</label></div></div>
+<div class="table"><div class="thead"><div>Date &amp; file</div><div>FRUS provenance</div><div>Document</div></div>
+<div id="list"></div></div>
+<div class="pager" id="pager"></div>
+</main></div>
+<main class="wrap" id="detail" hidden></main>
+<footer><div class="wrap"><a href="#about">Collection &amp; source notes</a><a href="exceptions.html">Catalog exceptions</a><a href="related.html">Related files</a><a download href="provenance.csv"><span data-icon="download"></span>Provenance CSV</a></div></footer>
+<dialog id="aboutDialog"><button class="close" aria-label="Close" data-icon="x"></button>
+<h2>About the collection</h2>
+<p>The White House Office of Appointments and Scheduling recorded President George H. W. Bush’s activities, travel and calls. The daily backup files include schedules, staff memoranda, telephone logs and other supporting records.</p>
+<h3>Coverage</h3>
+<p>Browse January 20, 1989 through January 20, 1993. The 2,936 dated folders include 241 with only an empty-folder marker. An exact date search shows every folder for that day. The <a href="related.html">31 related files</a> include block calendars and references to printed publications.</p>
+<h3>Search and highlights</h3>
+<p>Search by date, name, phrase, OA/ID or catalog number. Open a result to see matches in yellow, then use the arrows beside the count to move between them. Scans, handwriting and rotated pages can produce errors, especially in backup files. Check the image before quoting.</p>
+<h3>Source notes</h3>
+<p>Copy the FRUS-style note for each folder. The notes follow the catalog titles, including irregular dates. When the scan shows a different folder, the source note identifies the scanned folder. See <a href="exceptions.html">catalog exceptions</a>. Editorial notes explain corrections and unusual contents. Empty folders cite the marker alone. The February 18, 1989 diary appears under Diary although the Library filed it as Backup.</p>
+<p>The reader opens near the first document. Page 1 takes you back to the folder marker. Each high-contrast PDF preserves the full file in order and ends with an added reference sheet. Page counts exclude that sheet. Consult the original for faint marks, colors, redactions and restrictions.</p>
+<p>This independent edition is unaffiliated with NARA and the Department of State. The masthead is an AI-generated illustration.</p>
+<div class="links"><a href="https://www.bush41library.gov/digital-research-room/finding-aid/white-house-office-appointments-and-scheduling-files" target="_blank" rel="noopener">Bush Library guide</a><a href="https://catalog.archives.gov/id/186322" target="_blank" rel="noopener">National Archives Catalog</a></div></dialog>
+<dialog id="downloadDialog"><button class="close" aria-label="Close" data-icon="x"></button>
+<h2>Download the project</h2>
+<h3>Closed-system edition</h3>
+<p>One ZIP contains the complete reader, 2,936 dated PDFs, 31 related files, source notes, search highlights and recovery tools. Extract everything, then open <strong>index.html</strong>. The reader works without an internet connection or installation.</p>
+<a class="btn" id="start" href="https://github.com/therealjameswilson/george-h-w-bush-daily-diary/releases/download/v1.0/George-HW-Bush-Daily-Diary-Closed-System.zip"><span data-icon="download"></span>Download closed-system ZIP</a>
+<p><a href="https://github.com/therealjameswilson/george-h-w-bush-daily-diary/releases/download/v1.0/George-HW-Bush-Daily-Diary-Closed-System.zip.sha256">ZIP checksum</a> · <a href="reconstruction/START-HERE.txt">Instructions</a> · <a href="reconstruction/CHATGPT-5.4.txt">ChatGPT 5.4 prompt</a></p>
+<h3>Optional downloads</h3>
+<p><a href="https://github.com/therealjameswilson/george-h-w-bush-daily-diary/releases/download/v1.0/George-HW-Bush-PDFs.zip">Standalone PDFs with a plain HTML index</a> for systems where browser scripts are disabled.</p>
+<p><a href="supplements.html">Full-resolution NARA scans</a> in 17 separate ZIPs. Each folder’s details identify the matching ZIP.</p>
+<p><a href="provenance.csv" download>Download source notes (CSV)</a></p><p id="fileInfo" hidden></p></dialog>
+<div id="toast" role="status"></div>
+</body></html>

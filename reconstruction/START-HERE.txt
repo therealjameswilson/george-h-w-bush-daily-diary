@@ -1,0 +1,58 @@
+GEORGE H. W. BUSH DAILY DIARY
+1989–1993  /  Closed-system edition 1.0
+
+READ OFFLINE
+1. Transfer George-HW-Bush-Daily-Diary-Closed-System.zip and its .sha256
+   file. Use the ZIP from the release, which contains both sets of PDFs.
+2. Extract the entire ZIP into a short local path such as C:\GHWB.
+   Allow 3 GB for the extracted contents. Keep all subfolders together.
+3. Double-click index.html in a current desktop browser with local scripts
+   enabled. No installation, server, account or network connection is needed.
+4. Search for Scowcroft. Open January 24, 1989 under Diary, or go directly
+   to index.html#1989-01-24?q=Scowcroft. The first match is on scan page 4.
+   Use the arrows by the match count, then choose Provenance. Click Copy
+   provenance to paste the note into a document. Download PDF saves a normal
+   PDF with the reference sheet on the final page.
+
+COVERAGE
+There are 2,936 dated files and 31 related files from NARA series 186322.
+An exact date such as 2/18/1989 shows all folders, including markers.
+The Library used both daily diary and backup folders. A date in the index
+identifies the folder. Enclosures can carry different dates. The 241
+marker-only files are hidden in ordinary browsing until you select Show
+empty folders. Source notes identify the folder. Check the original before
+adding handling or classification information. OCR and highlighting cover
+the dated scans, excluding recognized administrative covers. OCR may miss
+words or misplace a highlight, particularly in the backups. The 31 related
+files have a separate linked index. Many contain only a publication notice.
+
+OPTIONAL FILES
+If local scripts are disabled, extract George-HW-Bush-PDFs.zip and open
+BROWSE.html. That separate ZIP contains ordinary PDF files with matching
+hashes and the source-note CSV. It is also possible to produce these from
+the closed-system edition with the export command below.
+
+The reader contains high-contrast copies. For original color or detail,
+transfer any needed NARA-186322-NN.zip supplements. The file details and
+provenance.csv identify the ZIP and original filename. Extract each into
+the reader folder, merging originals/ without changing filenames. Open the
+originals directly in your PDF viewer. Every original file has a recorded
+SHA-256. The external references printed inside PDFs are for research on
+a connected system. The local reader does not use them.
+
+RECOVERY
+Keep an unchanged copy of the download. To restore a working site without
+any software tools, extract that ZIP again into a new folder. If only the
+extracted files are available, see CHATGPT-5.4.txt or use Python 3.9 or
+later. The following commands use only its standard library. Run from the
+directory containing this file. On Windows, replace python3 with py -3.
+
+  python3 reconstruct.py check
+  python3 reconstruct.py restore ../GHWB-restored
+  python3 reconstruct.py export ../GHWB-PDFs
+
+Check tests all reader files and each embedded document. It also checks
+any optional originals present. Restore builds a fresh, independent reader
+from recovery/site.zip and recovery/days. Export writes ordinary PDFs,
+a script-free index and the CSV. Use a new destination on each run.
+Optional originals stay in the existing folder. Keep them separately.

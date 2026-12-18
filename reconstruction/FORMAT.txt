@@ -1,0 +1,33 @@
+Closed-system edition 1.0
+All paths are relative to the extracted directory. The public GitHub site
+uses PDF.js modules and two Git branches. This package instead contains a
+local copy of PDF.js, its license, and the complete data for both branches.
+No service, fetch request, account, build process or model is needed.
+
+provenance.csv is UTF-8 with BOM. Each file has an OA/ID, catalog NAID,
+source note, original page range, download filename and SHA-256 values for
+the reading copy and unmodified scan. The PDF filename describes the path
+after export. A related file has no single diary date.
+records.js assigns folders in NARA order and rows in date and type order.
+Each row.i is the one-based index into folders. A row.id is the fragment
+after # in a link. Use YYYY-MM-DD for the diary, and append -backup or
+-backup-2 for supporting files. The first scan is numbered 1. The last
+PDF page is always the project's additional source note.
+excerpts-0.js through excerpts-3.js contain per-row OCR text in order.
+positions/YYYY-MM.js assigns each row ID its list of page, data pairs.
+Base64 data holds one six-byte word box per ASCII alphanumeric token, in
+reading order. Each box contains four unsigned 12-bit big-endian values
+for left, top, right and bottom in units of 1/4095 of the page dimension.
+app.js maps normalized text offsets to these boxes at the current zoom.
+recovery/days/<ID>.js assigns a base64 string to window.localPDFs[ID].
+It contains the complete dated PDF, including its provenance sheet. The
+reconstruction tool decodes it as data. Related PDFs are ordinary files
+in pdf/related. recovery/site.zip duplicates the small reader files,
+related PDFs, OCR and word coordinates. SHA256SUMS covers the reader,
+the archived reader and every PDF wrapper. Originals are optional.
+
+If only the standalone PDFs are available, use BROWSE.html. If a wrapper
+is missing but the matching standalone PDF is intact, its contents are
+the UTF-8 bytes of window.localPDFs["ID"]="BASE64"; with the actual ID
+and the base64 payload, no wrapping and no final newline. Compare with
+SHA256SUMS before using. OCR coordinates require the original index.
